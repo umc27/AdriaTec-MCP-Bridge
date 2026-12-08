@@ -12,19 +12,29 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source
-        uses: actions/checkout@v5
+      - name: Download source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source
+          curl --fail --location --retry 3 \
+            --header "Authorization: Bearer ${GH_TOKEN}" \
+            --header "Accept: application/vnd.github+json" \
+            "${GITHUB_SERVER_URL}/api/v3/repos/${GITHUB_REPOSITORY}/tarball/${GITHUB_SHA}" \
+            --output /tmp/source.tar.gz
+          tar -xzf /tmp/source.tar.gz --strip-components=1 -C source
       - name: Set up Node.js
         uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: source/package-lock.json
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --prefix source
       - name: Run tests
-        run: npm test
+        run: npm test --prefix source
       - name: Check JavaScript syntax
         run: |
-          node --check src/server.js
-          node --check src/security.js
-          node --check scripts/setup.js
+          node --check source/src/server.js
+          node --check source/src/security.js
+          node --check source/scripts/setup.js

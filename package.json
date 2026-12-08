@@ -1,0 +1,19 @@
+{
+  "name": "adriatec-mcp-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A least-privilege local MCP server for connecting explicitly shared computer resources to compatible AI clients.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "setup": "node scripts/setup.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}

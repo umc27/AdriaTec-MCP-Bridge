@@ -1,0 +1,75 @@
+# Adriatec Source-Available Commercial License (ASACL) v1.0
+
+Copyright © 2026 Adriatec. All rights reserved.
+
+**License type:** Proprietary source-available license. This is not an open-source license approved by the Open Source Initiative (OSI).
+
+**Effective date:** 8 December 2026
+
+## 1. Definitions
+
+**“Licensor”** means the person or legal entity that owns, or is authorized to license, the relevant Licensed Materials. “Adriatec” is the project and business name under which these materials are published; this notice does not itself transfer copyright ownership.
+
+**“Licensed Materials”** means only the original source code and documentation in this repository that the Licensor owns or is authorized to license, and that are not identified as Excluded Materials.
+
+**“Excluded Materials”** include third-party software and dependencies, vendor or manufacturer materials, product catalogues, photographs, illustrations, stock images, fonts, icons, media files, logos, trademarks, service marks, customer materials, personal data, and any other content that the Licensor does not own or is not authorized to license. Excluded Materials remain subject to their own rights and license terms.
+
+**“Commercial Use”** means use for commercial advantage, monetary compensation, business operations, production services, or to provide a product or service to a third party, whether paid or unpaid.
+
+## 2. Limited evaluation permission
+
+Subject to this License, the Licensor grants you a limited, worldwide, non-exclusive, non-transferable, non-sublicensable, revocable permission to access, view, download, and make a reasonable number of copies of the Licensed Materials solely for personal or internal, non-commercial evaluation and study.
+
+You may run the Licensed Materials in a controlled, non-production test environment only to evaluate their functionality. This permission does not include deployment for real users, customers, or business operations.
+
+## 3. Uses requiring a separate commercial license
+
+You must obtain a separate written commercial license from the Licensor before you, or anyone acting on your behalf:
+
+- use the Licensed Materials for Commercial Use or in a production environment;
+- deploy, host, operate, or integrate them into a service, website, application, device, or product made available to customers or other third parties;
+- sell, rent, lease, sublicense, publish, distribute, or otherwise provide copies of the Licensed Materials or derivative works;
+- incorporate the Licensed Materials into another product or service for commercial or operational use;
+- modify or create derivative works for distribution, deployment, or Commercial Use.
+
+Without that separate written permission, these activities are not authorized by this License.
+
+## 4. Other restrictions
+
+You may not remove or alter copyright, attribution, license, or other proprietary notices. You may not claim ownership of the Licensed Materials or imply that the Licensor endorses you or your product. No right to use Adriatec names, logos, branding, or trademarks is granted by this License.
+
+## 5. GitHub platform terms
+
+This License does not limit the rights or permissions that GitHub grants to users under its own Terms of Service for operating GitHub and using its features, including viewing or forking a public repository within GitHub. Those platform permissions are separate from this License and do not constitute a general license from the Licensor to deploy, commercially exploit, sublicense, or distribute the Licensed Materials outside the GitHub service.
+
+## 6. Third-party materials
+
+Third-party components and Excluded Materials are not licensed under this document. You are responsible for identifying and complying with the terms that apply to them. Where a third-party license grants broader rights for a component, that third-party license governs that component.
+
+## 7. Reservation of rights and termination
+
+All rights not expressly granted are reserved by the Licensor. This License does not transfer ownership of any intellectual property.
+
+This permission terminates automatically if you materially breach this License. Where the breach can be remedied, it will be reinstated only after the breach has been fully remedied and the Licensor confirms reinstatement in writing. Upon termination, stop all use of the Licensed Materials and delete copies you control, except where retention is required by law.
+
+## 8. No warranty
+
+To the maximum extent permitted by applicable law, the Licensed Materials are provided “AS IS” and “AS AVAILABLE”, without warranties or conditions of any kind, whether express, implied, statutory, or otherwise, including warranties of merchantability, fitness for a particular purpose, title, and non-infringement. The Licensor does not warrant that the Licensed Materials will be error-free, secure, or uninterrupted.
+
+## 9. Limitation of liability
+
+To the maximum extent permitted by applicable law, the Licensor will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of profits, revenue, data, goodwill, or business interruption arising from or related to the Licensed Materials or this License. Nothing in this License excludes liability that cannot lawfully be excluded or limited.
+
+## 10. Commercial licensing and contact
+
+Commercial permissions must be set out in a separate written agreement signed by the relevant rights holder. A public repository, message, discussion, or informal statement does not by itself grant a commercial license.
+
+For licensing enquiries, contact: **info@adriatec.me**
+
+## 11. General
+
+If any provision of this License is held unenforceable, the remaining provisions will continue to apply to the extent permitted by law. This License does not remove any rights that cannot be excluded under applicable law.
+
+---
+
+**Important:** This is a project-specific proprietary license draft. Before relying on it for paid licensing or enforcement, the rights holder, ownership of each included work, and the final wording should be reviewed by a qualified lawyer in the relevant jurisdiction.
